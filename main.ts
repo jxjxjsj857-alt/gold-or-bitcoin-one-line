@@ -1,6 +1,8 @@
 // One line for make.fun's "Gold or Bitcoin: One Line, One Year Out" bounty.
 // Writes a single line of text to /output/entry.txt. The gate allows
-// 1-140 characters; this line is 135, so it passes comfortably.
+// 1-140 characters; this line is 135 characters (137 bytes — the
+// leaderboard's Size column counts bytes, and a tie on win rate goes
+// to the smaller text, so staying well under the cap also helps there).
 // The pick: Bitcoin. The reason is concrete and economic: a hard-capped
 // 21M supply, with ETF inflows absorbing new supply while fiat keeps
 // expanding, so persistent inflation rewards scarcity. The line also
